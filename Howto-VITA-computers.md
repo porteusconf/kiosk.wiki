@@ -1,5 +1,7 @@
 ## Trouble-shooting and survival guide for vita program computers
 
+NOTE: Please look first at newest version of this guide on web at [http://bit.ly/2PzSY4O](http://bit.ly/2PzSY4O)  
+
 *  Many cleaning wipes will destroy the computer. Use only a slightly damp paper towel, then gently dry with a paper towel. NO DISINFECTING WIPES ARE ALLOWED -- except on your hands or table 
 
 *  Do NOT write the password on labels on the computer. User: taxprep or KathyP (NOT Admin or volunteer). Password: (ask!) 
