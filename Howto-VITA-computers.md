@@ -8,13 +8,9 @@ NOTE: Please look first at newest version of this guide on web at [bit.ly/vitahe
 
 *  Do NOT write the password on labels on the computer. User: taxprep or KathyP (NOT Admin or volunteer). Password: (ask!) 
 
-*  Automatic software updates are turned off, but only for the network intended for VITA use. Manual updates can be performed of Google-Chrome, Adobe Acrobat Reader DC, etc. 
-
 *  For TaxSlayer, only use Chrome browser (red, yellow, green circle) and not Internet Explorer (blue-e). 
 
-*  Please do not install additional software without asking me or other IT folks. 
-
-*  VITA computers are not to be used for personal browsing, due to malware risks. 
+*  Automatic software updates are turned off, but only for the network intended for VITA use. Manual updates can be performed of Google-Chrome, Adobe Acrobat Reader DC, etc.  Please do not install additional software without asking me or other IT folks. VITA computers are not to be used for personal browsing, due to malware risks. 
 
 *  When done using, click on "Shutdown". Then unplug power, and verify *no* lites anywhere are on before storing in case.  *Loosely* wrap up the  power cords and mouse cord (and tie up power cords with velcro strap).  
 
@@ -30,6 +26,6 @@ On some newer laptops, there is a keyboard-shortcut: each press of both Fn+F6 ke
 
 *  If your screen is dim, verify all power cords are connected firmly. Hover mouse over battery icon at bottom right and you should see "(plugged in)". And/or there may be an indicator light by the power-plug or front of laptop. 
 
-*  If all else fails, shutdown and restart. Shutdown the pc first, then the printer (if any) and wait 10 seconds. Then power up the printer, and finally the pc. If any issues still persist with computer or printer please report it to QR or site IT folks. If they aren't able to resolve it, call Bill Day 660-1514 which forwards to my cell, so you may get a call back from a 919-482-xxxx number if I am not at 660-1514. 
+*  If all else fails, shutdown and restart. Shutdown the pc first, then the printer (if any) and wait 10 seconds. Then power up the printer, and finally the pc. If any issues still persist with computer or printer, please report it to QR or site IT folks. If they aren't able to resolve it, call Bill Day 660-1514 which forwards to my cell, so you may get a call back from a 919-482-xxxx number if I am not at 660-1514. 
 
 And finally, again, you might want to check for any late-breaking advice at [bit.ly/vitahelp](http://bit.ly/vitahelp) This website lets you quickly find any recent changes and when they were made!
