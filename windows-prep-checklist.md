@@ -2,7 +2,7 @@ Note: "Rclick" means to right-click on an item (that is, with right button of mo
 
 * Google-> ... -> Help -> About (let it update if it wants). Version should be 79.x or newer (*not* 78.x)
 
-* Open pdf on desktop. Should open in "Adobe Acrobat Reader CF" -> Help -> Check for updates.
+* Open any pdf file on desktop. Should open in "Adobe Acrobat Reader CF" -> Help -> Check for updates.
 Should be [20]19.021.2058 or newer.
 
 * Verify windows version is 10.8.18363.535 (or newer): Rclick Start -> Windows PowerShell (admin) -> ```cmd```   
@@ -11,8 +11,7 @@ Should be [20]19.021.2058 or newer.
 cmd
 Microsoft Windows [Version 10.0.18363.535]
 ```
-* Rclick Start (search) Printers -> "Microsoft print to PDF" -> Manage -> Sert as default
-
+* Rclick Start (search) Printers -> Rclick on the HP printer (if any) -> Set as default 
 * Rclick Start (search) Mouse Settings -> Additional Mouse Settings -> Right-most tab. Enable any options to "show in taskbar (or in system tray)". If you see it, enable any option to similar to "Disable internal pointing device when external usb pointing device (aka "a mouse") is attached"
 
 ![disable-tpad-when-mouse-plugged-in.png](https://github.com/porteusconf/kiosk/blob/master/images/disable-tpad-when-mouse-plugged-in.png?raw=true)
