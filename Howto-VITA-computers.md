@@ -1,8 +1,8 @@
 ### Trouble-shooting and survival guide for vita program computers
 
-NOTE: Please look first at newest version of this guide on web at [bit.ly/vitahelp](http://bit.ly/vitahelp)  
+NOTE: If you have internet, please look first at newest version of this guide on web at [bit.ly/vitahelp](http://bit.ly/vitahelp) otherwise, read on!
 
-* If no internet, try connecting a network cable. If no cables available, verify wifi is on: keys on top row (with radio-tower or airplane icon) may turn on or off wifi: typically one of F5, F7, F9. Some laptops also have switch on the front edge of the laptop to turn on/off wifi. On IRS HP laptops, the lighted radio tower above F5-key must be blue, not orange. 
+* If no internet, try connecting a network cable. If no cables available, verify wifi is on: keys on top row (with radio-tower or airplane icon) may turn on or off wifi: typically one of F5, F7, F9. Some laptops also have switch on the front edge of the laptop to turn on/off wifi. On IRS HP laptops, the lighted radio tower above F5-key must be blue, not orange. Use "**DogwoodTech**" wifi if available & try to avoid "**Orange_Public_Wifi**" (slow).
 
 *  Many cleaning wipes will destroy the computer. Use only a slightly damp paper towel, then gently dry with a paper towel. NO DISINFECTING WIPES ARE ALLOWED -- except on your hands or table 
 
