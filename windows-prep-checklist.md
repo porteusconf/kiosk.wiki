@@ -3,8 +3,9 @@ Note: "Rclick" means to right-click on an item (that is, with right button of mo
 * Connect to un-metered internet so we can upgrade to 1909. Quickest way: Insert CD marked win10-64-1909 -> Setup.exe. Choose to do updates, and for "Choose what to keep" select "Data and Apps". Takes 15-20 minutes. After it finishes, keep checking for and installing updates until there are no updates left to do (may take upto another 15-20 minutes), but you can do most of steps below while updates are installed in background.
 
 * Google-> ... -> Help -> About (let it update if it wants). Version should be 79.x or newer (*not* 78.x) Settings -> Home add 4th tab [https://bit.ly/vitahelp](https://bit.ly/vitahelp)  Import bookmarks.html (link from Ric coming soon).
+Anyone know is this the correct link for folks managing appointments: [https://account.appointment-plus.com/ap/ap_admin_v2/login.php?_ga=2.182071527.1515330467.1512426601-262300478.1512426601](https://account.appointment-plus.com/ap/ap_admin_v2/login.php?_ga=2.182071527.1515330467.1512426601-262300478.1512426601) That is, do they use https://account.appointment-plus.com/ to manage appointments?
 
-* Open any pdf file on desktop. Should open in "Adobe Acrobat Reader CF" -> Help -> Check for updates.
+* Open any pdf file on desktop. Should open in "Adobe Acrobat Reader DC" -> Help -> Check for updates.
 Should be [20]19.021.2058 or newer.
 
 * Verify windows version is 10.8.18363.535 (or newer): Rclick Start -> Windows PowerShell (admin) -> ```cmd```   
