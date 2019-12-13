@@ -1,6 +1,8 @@
-Note: "Rclick" means to right-click on an item (that is, with right button of mouse or trackpad).
+Note: "Rclick" means to right-click on an item (that is, with right button of mouse or trackpad
 
-* Google-> ... -> Help -> About (let it update if it wants). Version should be 79.x or newer (*not* 78.x)
+* Connect to un-metered internet so we can upgrade to 1909. Quickest way: Insert CD marked win10-64-1909 -> Setup.exe. Choose to do updates, and for "Choose what to keep" select "Data and Apps". Takes 15-20 minutes. After it finishes, keep checking for and installing updates until there are no updates left to do (may take upto another 15-20 minutes), but you can do most of steps below while updates are installed in background.
+
+* Google-> ... -> Help -> About (let it update if it wants). Version should be 79.x or newer (*not* 78.x) Settings -> Home add 4th tab [https://bit.ly/vitahelp](https://bit.ly/vitahelp)  Import bookmarks.html (link from Ric coming soon).
 
 * Open any pdf file on desktop. Should open in "Adobe Acrobat Reader CF" -> Help -> Check for updates.
 Should be [20]19.021.2058 or newer.
@@ -9,12 +11,16 @@ Should be [20]19.021.2058 or newer.
 (If older than 535, like 10.0.18363.476, install update [KB4530684](http://www.catalog.update.microsoft.com/Search.aspx?q=KB4530684))
 ``` terminal
 cmd
+ver
 Microsoft Windows [Version 10.0.18363.535]
 ```
-* Rclick Start (search) Printers -> Rclick on the HP printer (if any) -> Set as default 
+* Rclick Start (search) Printers -> Rclick on the HP printer (if any) -> Set as default
+ 
 * Rclick Start (search) Mouse Settings -> Additional Mouse Settings -> Right-most tab. Enable any options to "show in taskbar (or in system tray)". If you see it, enable any option to similar to "Disable internal pointing device when external usb pointing device (aka "a mouse") is attached"
 
 ![disable-tpad-when-mouse-plugged-in.png](https://github.com/porteusconf/kiosk/blob/master/images/disable-tpad-when-mouse-plugged-in.png?raw=true)
 
-* Rclick start -> Settings -> Updates -> Advanced options. Turn off first 3 items, turn on the 4th:
+* Once windows has no more updates to do, Rclick start -> Settings -> Updates -> Advanced options. Turn off first 3 items, turn on the 4th:
 ![turn-off-updates.png](https://github.com/porteusconf/kiosk/blob/6464f4a58d9c0ff5292c0a41f930457656515fff/images/turn-off-updates.png?raw=true)
+
+* Connect ethernet cable. In network, Rclick "Network...", Properities -> Set as metered. On site, we'll want to set every wifi network to metered, and for every wifi network except one(s) we use, select "forget" and/or un-check "automatically connect when in range" 
