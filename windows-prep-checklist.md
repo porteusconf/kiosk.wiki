@@ -7,8 +7,8 @@ Anyone know is this the correct link for folks managing appointments: [https://a
 
 * Ric's bookmarks. Download and save [VITA-Prep-Bookmarks-FS2020.html](https://raw.githubusercontent.com/porteusconf/kiosk/master/images/VITA-Prep-Bookmarks-FS2020.html) file. Newer file may be [here on gdrive.](https://drive.google.com/file/d/1UCpjiYRkePG6ktbirF3p5dTs9LEKKHzI/view?usp=sharing) In Chrome > Select Settings > Bookmarks > Import bookmarks and settings.  Choose "Bookmarks HTML File" and click "Choose File".  Select the file you downloaded.  Insure the "Show bookmarks bar" is on and click "Done". 
 
-* Open any pdf file on desktop. Should open in "Adobe Acrobat Reader DC" -> Help -> Check for updates.
-Should be [20]19.021.2058 or newer.
+* Download [OrangeVITA-computers.pdf](https://github.com/porteusconf/kiosk/raw/master/images/OrangeVITA-computers.pdf) to desktop. Should open in "Adobe Acrobat Reader DC" -> Help -> Check for updates.
+Should be [20]19.021.2058 or newer. If on desktop, delete old "Orange Vita Computer...[Usage TY2018].pdf file.
 
 * Verify windows version is 10.8.18363.535 (or newer): Rclick Start -> Windows PowerShell (admin) -> ```cmd```   
 (If older than 535, like 10.0.18363.476, install update [KB4530684](http://www.catalog.update.microsoft.com/Search.aspx?q=KB4530684))
