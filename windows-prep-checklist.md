@@ -1,6 +1,6 @@
 Note: "Rclick" means to right-click on an item (that is, with right button of mouse or trackpad
 
-* Do a 2-minute short self-test of the drive with Gsmartcontrol. (Install the  [Windows 64-bit Installer](https://gsmartcontrol.sourceforge.io/home/index.php/Downloads). If it says "read failure" (as shown on right below, then we need to replace the drive. If  it says "completed  without  error" then proceed. ![read-failure](https://github.com/porteusconf/kiosk/raw/master/images/new-ssd-replaces-hd-with-read-failure.PNG)
+* Do a 2-minute short self-test of the drive with Gsmartcontrol. (Install the  [Windows 64-bit Installer](https://gsmartcontrol.sourceforge.io/home/index.php/Downloads). If it says "read failure" (as shown on right below, then we need to replace the drive, so set the pc aside for IT, and proceed no further. But, if  it says "completed  without  error" then proceed. ![read-failure](https://github.com/porteusconf/kiosk/raw/master/images/new-ssd-replaces-hd-with-read-failure.PNG)
 
 * Connect to un-metered internet so we can upgrade win10, if need be, to a supported version (like 20H2, 21H1, or 21H2). Rclick Start -> (search for and then run): WINVER  and in the "Windows10" window the version should have an H, such as 20H2, 21H1, or 21H2. If it is 20H2, you do not need to upgrade to 21H1 nor 21H2. Or if 21H1 you do not need to upgrade to 21H2.
 
