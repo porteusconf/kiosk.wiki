@@ -1,8 +1,8 @@
 ### Trouble-shooting and survival guide for vita program computers
-
+STATUS/known-issues: Seymour_Tech wifi may be slow. Hope to resolve late Jan 2022.
 NOTE: If you have internet, please look first at newest version of this guide on web at [bit.ly/vitahelp](http://bit.ly/vitahelp) otherwise, read on!
 
-* If no internet, try connecting a network cable. If no cables available, verify wifi is on: keys on top row (with radio-tower or airplane icon) may turn on or off wifi: typically one of F5, F7, F9. Some laptops also have switch on the front edge of the laptop to turn on/off wifi. On IRS HP laptops, the lighted radio tower above F5-key must be blue, not orange. Use "**DogwoodTech**" wifi if available & try to avoid "**Orange_Public_Wifi**" (slow).
+* If no internet, try connecting a network cable. If no cables available, verify wifi is on: keys on top row (with radio-tower or airplane icon) may turn on or off wifi: typically one of F5, F7, F9. Some laptops also have switch on the front edge of the laptop to turn on/off wifi. On IRS HP laptops, the lighted radio tower above F5-key must be blue, not orange. Use "**DogwoodTech**" wifi if available & try to avoid "**Orange_Public_Wifi**" or other wifi connections as they may be slow. If you have a cell-phone, try viewing this website on your phone, which is always at easy-to-remember URL [bit.ly/vitahelp](http://bit.ly/vitahelp)
 
 *  Many cleaning wipes will destroy the computer. Use only a slightly damp paper towel, then gently dry with a paper towel. NO DISINFECTING WIPES ARE ALLOWED -- except on your hands or table 
 
@@ -26,6 +26,8 @@ On some newer laptops, there is a keyboard-shortcut: each press of both Fn+F6 ke
 
 *  If your screen is dim, verify all power cords are connected firmly. Hover mouse over battery icon at bottom right and you should see "(plugged in)". And/or there may be an indicator light by the power-plug or front of laptop. 
 
-*  If all else fails, shutdown and restart. Shutdown the pc first, then the printer (if any) and wait 10 seconds. Then power up the printer, and finally the pc. If any issues still persist with computer or printer, please report it to QR or site IT folks. If they aren't able to resolve it, call Bill Day 660-1514 which forwards to my cell, so you may get a call back from a 919-482-xxxx number if I am not at 660-1514. 
+*  If all else fails, shutdown and restart. Shutdown the pc first, then the printer (if any) and wait 10 seconds. Then power up the printer, and finally the pc. If you can try another computer or printer. If the need is urgent, please try to contact Bill Day:
+1. landline  643 0436 at usual area-code. Try this first as I have poor cell signal at home. 
+2. verizon   382 9541  Texting is more reliable than calling. Pls do *NOT* leave voice mail at 9541: instead try texting, or call land line to leave message, or gmail ncprius2 etc.
 
-And finally, again, you might want to check for any late-breaking advice at [bit.ly/vitahelp](http://bit.ly/vitahelp) This website lets you quickly find any recent changes and when they were made!
+And finally, if there are known outages or issues, we'll update the top STATUS line at top of this page. [bit.ly/vitahelp](http://bit.ly/vitahelp) 
