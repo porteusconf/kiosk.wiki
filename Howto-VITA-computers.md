@@ -28,9 +28,11 @@ NOTE: If you have internet, please use newest version of this guide on web, alwa
 *  When typing, your palm might brush on the touchpad, which may frustratingly move the cursor elsewhere on the page so you end up typing in the wrong place! You may use an external keyboard. Or, below is how to disable the touchpad after you plug-in the mouse (and/or use red TrackPoint "nub", by H-key on some laptops)
 ![trackpoint](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mouse_pointing_stick.jpeg/320px-Mouse_pointing_stick.jpeg) 
 
-Some laptops will automatically disable the touchpad while a mouse is in use. But if touchpad is still on when using a mouse (or red TrackPoint nub), you can always manually disable (or re-enable) the trackpad as shown in some examples below. Note: I've tried to ensure the touchpad is enabled on each reboot, but when are done, before you unplug mouse, you probably should "Enable Touchpad" and verify it works again once mouse is unplugged. 
+Some laptops will automatically disable the touchpad while a mouse is in use. But if touchpad (or red TrackPoint nub) is still active when using a mouse , you can always manually disable (or re-enable) them. For trackpad, see some examples below. Note: I've tried to ensure the touchpad is automatically enabled on each reboot. But you may want to verify, when done using laptop, that touchpad works when no mouse is in use. If touchpad is dead, you can try any method below to enable touchpad, especially before you shutdown (power off). If methods below do not enable touchpad, try restarting laptop. If touchpad still dead, please report the issue, and leave note on laptop to use it with mouse.
 
-On any laptop, you should be able to find a checkbox to Enable/Disable the touchpad somewhere under: Settings (Windows-i) -> Devices -> Touchpad -> Additional Settings.  An icon (gray or red) in tool-trays may also work:
+On any laptop, you should be able to find a checkbox to Enable/Disable the touchpad somewhere under: Settings (WindowKey+i) -> Devices -> Touchpad -> Additional Settings.  An icon (gray or red) in tool-trays may also work:
 ![touchpad-on-off.png](https://github.com/porteusconf/kiosk/blob/master/images/touchpad-on-off.png?raw=true)
 
-On some newer laptops, there is a keyboard-shortcut: each press of both Fn+F6 keys will turn touchpad on or off.  ![Fn-and-F6-keys-for-touchpad-on-off.png](https://github.com/porteusconf/kiosk/blob/master/images/Fn-and-F6-keys-for-touchpad-on-off.png?raw=true)   
+Some laptops have a key-shortcut, like Fn+F6 or just F6, that turns touchpad on or off. Each press of F6 key toggles state of touchpad: enable it if off, or disable it if on. It may (or may not) require you hold down Fn key while pressing F6.
+
+  ![Fn-and-F6-keys-for-touchpad-on-off.png](https://github.com/porteusconf/kiosk/blob/master/images/Fn-and-F6-keys-for-touchpad-on-off.png?raw=true) 
