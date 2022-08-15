@@ -1,3 +1,4 @@
+Note: [bit.ly/vitahelp](http://bit.ly/vitahelp) is the easy-to-remember URL for this webpage. 
 ### Bookmarks
 
 ***
