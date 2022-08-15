@@ -75,7 +75,7 @@ NOTE: If you have internet, please use newest version of this guide on web, alwa
 
 * Full shutdown or restart is always worth trying: not sleep, not hibernate. Shutdown pc first, then the printer (if any) and wait 10 seconds. Then power up the printer, and finally the pc. Or, try another computer or printer. If the need is urgent, please try to contact Ric Wallers gmail ricatchnc (remember as RIC AT Chapel Hill NC) or Bill Day at 1 or 2:
 1. landline  643 0436 at usual area-code. Try this first as I have poor cell signal at home. 
-2. verizon   382 9541  Texting is more reliable than calling. Pls do *NOT* leave voice mail at 9541: instead try texting, or call land line to leave message, or gmail ncprius2 etc.
+2. verizon   482 9541  Texting is more reliable than calling. Pls do *NOT* leave voice mail at 9541: instead try texting, or call land line to leave message, or gmail ncprius2 etc.
 
 *  Many cleaning wipes will destroy the computer. Use only a slightly damp paper towel, then gently dry with a paper towel. NO DISINFECTING WIPES ARE ALLOWED -- except on your hands or table 
 
