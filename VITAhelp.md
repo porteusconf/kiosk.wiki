@@ -1,4 +1,4 @@
-Note: [bit.ly/vitahelp](http://bit.ly/vitahelp) is the easy-to-remember URL for this webpage. 
+Note: [bit.ly/vitahelp](http://bit.ly/vitahelp) is the easy-to-remember URL for this webpage, and we'll post any late-breaking issues and status updates right here at the top of this webpage!
 ### Bookmarks
 
 ***
