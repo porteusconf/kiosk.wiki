@@ -1,5 +1,67 @@
+### Bookmarks
+
+***
+
+[AppointmentPlus Client Log In](https://account.appointment-plus.com/ap/ap_admin_v2/login.php)
+
+[Support for the Orange VITA Team](https://sites.google.com/view/ocncvita/)
+
+[Home Page - VITA/TCE Springboard](https://vita.taxslayerpro.com/)
+
+### VITA PREP
+
+[Simplified Method (Pension Exclusion Calculator)](http://cotaxaide.org/tools/Annuity%20Calculator.html)
+
+### NC Real Estate Tax Bill Search
+
+[NC DMV - Vehicle Taxes Paid](https://edmv.ncdot.gov/MyDMV/MyDMVAccount/Login)
+
+[NC Real Estate Tax Bill Search Durham County](http://www.ustaxdata.com/nc/durham/durhamtaxsearch.cfm)
+
+[NC Real Estate Tax Bill Search Orange County](http://web.co.orange.nc.us/publicwebaccess/)
+
+[NC Real Estate Tax Bill Search Alamance County](https://alamance.ustaxdata.com/)
+
+[Stock Prices Historical - MarketWatch](http://www.marketwatch.com/tools/quotes/historical.asp)
+
+[TaxSlayer Entering a Sch K-1 (Form 1041)](https://www.taxslayerpro.com/kbhelp/KnowledgebaseArticle53780.aspx?language=1&page=1&path=Schedule-K-1-(Form-1041)---Overview&q=Schedule%20K-1%20(Form%201041)%20-%20overview)
+
+[Form W-2 Box 12 Codes (TaxSlayer)](https://www.taxslayerpro.com/kb/knowledgebasearticle50293.aspx)
+
+[IRS View Your Tax Account Information](https://www.irs.gov/uac/view-your-tax-account)
+
+[Tools - TaxVolunteers.com](https://www.taxvolunteers.com/)
+
+[Tools - AARP Tax-Aide](https://cotaxaide.org/tools/)
+
+[IRS Tools](https://www.irs.gov/help/tools)
+
+[IRS Forms & Pubs](https://www.irs.gov/forms-instructions)
+
+[IRS Glossary](https://apps.irs.gov/app/understandingTaxes/student/glossary.jsp)
+
+[IRS Interactive Tax Assistant (ITA)](https://www.irs.gov/uac/interactive-tax-assistant-ita-1)
+
+[IRS Per Diem Rates Look-Up | GSA](https://www.gsa.gov/travel/plan-book/per-diem-rates/per-diem-rates-lookup/?action=perdiems_report&state=NC&fiscal_year=2019&zip=&city=)
+
+[NC Individual Tax Page](http://www.dor.state.nc.us/downloads/individual.html)
+
+[NC VITA Tax Prep Guide](http://www.dornc.com/practitioner/vita/index.html)
+
+[TaxSlayer Home Page - VITA/TCE Springboard](https://vita.taxslayerpro.com/)
+
+[O/C VITA Team Website](http://www.orangechathamvita.org/)
+
+[SignUpGenius: All Vita Signups](https://tinyurl.com/allsignups)
+
+[Tax Law Training Slides TY2019 - Google Drive](https://drive.google.com/drive/folders/10-fKtnWc0DXApb07pRauxL4gqznQM3JR)
+
+[vitatce - Login](https://vita.taxslayerpro.com/ProAvalon/CoreLink/Index?ReturnUrl=%2fproavalon)
+
+[](https://vita-min-prod-docs.s3.amazonaws.com/s0l9l7zk74j4meys439g5job5kt8?response-content-disposition=inline%3B%20filename%3D%2216140331795313618411501826605606.jpg%22%3B%20filename%2A%3DUTF-8%27%2716140331795313618411501826605606.jpg&response-content-type=image%2Fjpeg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARSFYYT2DQBI56YFZ%2F20210228%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20210228T041954Z&X-Amz-Expires=20&X-Amz-SignedHeaders=host&X-Amz-Signature=876813038ed2fbd76ed72bbf95c5893981b2b3795861fa595383e506ede084b4)
+
+***
 ### Trouble-shooting and survival guide for vita program computers
-STATUS/known-issues: Seymour_Tech wifi may be slow. Hope to resolve late Jan 2022.
 (In case of known outages or issues, we'll update this STATUS line at top of [bit.ly/vitahelp](http://bit.ly/vitahelp) )
 
 ***
@@ -36,3 +98,5 @@ On any laptop, you should be able to find a checkbox to Enable/Disable the touch
 Some laptops have a key-shortcut, like Fn+F6 or just F6, that turns touchpad on or off. Each press of F6 key toggles state of touchpad: enable it if off, or disable it if on. It may (or may not) require you hold down Fn key while pressing F6.
 
   ![Fn-and-F6-keys-for-touchpad-on-off.png](https://github.com/porteusconf/kiosk/blob/master/images/Fn-and-F6-keys-for-touchpad-on-off.png?raw=true) 
+
+***
